@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+
+  <!-- フォント -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kiwi+Maru&family=Kosugi+Maru&display=swap" rel="stylesheet">
+
+  <!-- 画像切り替え -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/bxslider/4.2.12/jquery.bxslider.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/bxslider/4.2.12/jquery.bxslider.min.js"></script>
+  <script type="text/javascript">
+    $(document).ready(function () {
+      $('.slider').bxSlider({
+        auto: true,
+        pause: 5000, // 画像がスライドするスピード
+      });
+    });
+  </script>
+</head>
+
+<body>
+  <!-- ヘッダー -->
+  <header>
+    <h1>
+      <a href="index.html" class="logo">
+        <img src="img/ロゴ.svg" alt="ロゴ">
+      </a>
+    </h1>
+    <nav>
+      <ul>
+        <li><a href="index.html#about">当店について</a></li>
+        <li><a href="index2.html#movie">上映作品</a></li>
+        <li><a href="index.html#shop">店舗情報</a></li>
+        <li><a href="index.html#contact">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ヒーローセクション -->
+  <section class="hero">
+    <a href="#about">
+      <div class="slider">
+        <img src="img/photo1.jpg" alt="">
+        <img src="img/photo2.jpg" alt="">
+        <img src="img/photo3.jpg" alt="">
+        <img src="img/photo4.jpg" alt="">
+        <img src="img/photo5.jpg" alt="">
+        <img src="img/photo6.jpg" alt="">
+        <img src="img/photo7.jpg" alt="">
+      </div>
+    </a>
+  </section>
+
+  <main>
+    <!-- 当店について -->
+    <section class="main-section about" id="about">
+      <div class="container">
+        <div class="heading-group">
+          <h2>
+            <span>当店について</span>
+          </h2>
+        </div>
+        <div class="layout">
+          <div class="image">
+            <img src="img/プラネタリウム.png" alt="イメージイラスト">
+          </div>
+          <div class="text">
+            <h3>すごいプラネタリウム</h3>
+            <p>2000年以上の歴史を持つ老舗プラネタリウム</p>
+            <p>秘境に位置しており、とてもきれいな星空を観察することができます</p>
+            <p>この恵まれた秘境で観測した星空をプラネタリウムとして投影しています</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 上映作品 -->
+    <section class="main-section movie">
+      <div class="container">
+        <div class="heading-group">
+          <h2>
+            <span>上映作品</span>
+          </h2>
+        </div>
+        <ul class="movie-list">
+          <li>
+            <div class="movie-card">
+              <img src="img/季節の星座の画像.png" alt="季節の星座">
+              <p class="name">季節の星座</p>
+              <p class="time">10:00~10:45</p>
+            </div>
+          </li>
+          <li>
+            <div class="movie-card">
+              <img src="img/「太陽系」.png" alt="太陽系">
+              <p class="name">太陽系</p>
+              <p class="time">11:00~11:45</p>
+            </div>
+          </li>
+          <li class="movie-card">
+            <img src="img/黄道十二星座.png" alt="黄道十二星座">
+            <p class="name">黄道十二星座</p>
+            <p class="time">12:00~12:45</p>
+          </li>
+          <li>
+            <div class="movie-card">
+              <img src="img/宇宙人.png" alt="宇宙人">
+              <p class="name">宇宙人</p>
+              <p class="time">14:00~14:45</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="movie-jump">
+        ほかにも様々な作品を上映しています
+        <button class="btn-movie" id="btn"><a href="index2.html">上映作品一覧へ</a></button>
+      </div>
+    </section>
+    <!-- 店舗情報 -->
+    <search class="main-section shop" id="shop">
+      <div class="container">
+        <div class="layout">
+          <div class="text">
+            <div class="heading-group">
+              <h2>
+                <span>店舗情報</span>
+              </h2>
+            </div>
+            <h3>
+              <span>プラネタリウム</span>
+            </h3>
+            <dl>
+              <dt>住所</dt>
+              <dt>〒000-0000 グリーンランド</dt>
+              <dt>営業時間</dt>
+              <dt>9:00-20:00</dt>
+              <dt>定休日</dt>
+              <dt>毎週火曜</dt>
+              <dt>電話番号</dt>
+              <dt>888-0000-8888</dt>
+            </dl>
+          </div>
+          <div class="map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15844.796134203623!2d-44.18575456396486!3d60.23700125819162!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4eab23a49cd73751%3A0x309f44d5a5b30a2d!2zTsO7aywg44Kw44Oq44O844Oz44Op44Oz44OJ!5e0!3m2!1sja!2sjp!4v1754553916564!5m2!1sja!2sjp"
+              width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+      </section>
+      <!-- お問い合わせ -->
+      <section class="main-section contact" id="contact">
+        <div class="container">
+          <div class="heading-group">
+            <h2>
+              <span>お問い合わせ</span>
+            </h2>
+          </div>
+          <p>ご不明点等あれば、お気軽にお問い合わせください</p>
+          <div class="layout">
+            <div class="tel">
+              <p class="label">電話でお問い合わせ</p>
+              <a href="tel:0312345678" class="number">
+                <img src="img/icon-tel.svg" alt="電話アイコン">
+                888-0000-8888
+              </a>
+              <p class="hour">受付時間: 9:00~20:00(火曜定休日)</p>
+            </div>
+            <div class="form">
+              <p class="label">フォームでお問い合わせ</p>
+              <a href="contact.html" class="button">お問い合わせフォームへ</a>
+            </div>
+          </div>
+        </div>
+      </section>
+  </main>
+  <!-- フッター -->
+  <footer>
+    <a href="index.html" class="logo">
+      <img src="img/ロゴ.svg" alt="DESIGN COFFEEのロゴ">
+    </a>
+    <nav>
+      <ul>
+        <li>
+          <a href="index.html#about">当店について</a>
+        </li>
+        <li>
+          <a href="index2.html">上映作品</a>
+        </li>
+        <li>
+          <a href="index.html#shop">店舗情報</a>
+        </li>
+        <li>
+          <a href="index.html#contact">お問い合わせ</a>
+        </li>
+      </ul>
+    </nav>
+    <p class="copyright">&copy; 2025 planetarium</p>
+  </footer>
+</body>
+
+</html>
